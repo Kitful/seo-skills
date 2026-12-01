@@ -1,0 +1,17 @@
+{
+  "name": "kitful",
+  "description": "Free writing and SEO skills from Kitful.",
+  "owner": {
+    "name": "Kitful",
+    "url": "https://kitful.ai"
+  },
+  "plugins": [
+    {
+      "name": "kitful-skills",
+      "source": "./",
+      "description": "Free skills for writing articles that do not read as AI, SEO on your own site, stores and marketing your product. No key or account needed.",
+      "category": "marketing",
+      "homepage": "https://kitful.ai"
+    }
+  ]
+}
