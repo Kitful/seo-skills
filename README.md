@@ -7,19 +7,19 @@ Free skills for Claude Code, Codex, Cursor, Gemini CLI and other coding agents. 
 All skills, any agent:
 
 ```bash
-npx skills add Kitful/skills
+npx skills add Kitful/seo-skills
 ```
 
 One skill:
 
 ```bash
-npx skills add Kitful/skills --skill article-humanizer
+npx skills add Kitful/seo-skills --skill article-humanizer
 ```
 
 Claude Code plugin:
 
 ```
-/plugin marketplace add Kitful/skills
+/plugin marketplace add Kitful/seo-skills
 /plugin install kitful-skills@kitful
 ```
 
