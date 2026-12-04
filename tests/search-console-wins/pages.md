@@ -1,0 +1,22 @@
+Top pages,Last 28 days Clicks,Previous 28 days Clicks,Last 28 days Impressions,Previous 28 days Impressions,Last 28 days CTR,Previous 28 days CTR,Last 28 days Position,Previous 28 days Position
+https://example.com/,410,398,1890,1850,21.69%,21.51%,1.2,1.3
+https://example.com/blog/when-to-harvest-potatoes,59,55,2050,1990,2.88%,2.76%,3.6,3.8
+https://example.com/blog/tomato-blight-signs,22,64,980,2710,2.24%,2.36%,6.1,5.9
+https://example.com/blog/seed-starting-calendar,18,21,2950,2800,0.61%,0.75%,11.4,11.9
+https://example.com/blog/how-to-sharpen-a-hoe,81,77,1000,960,8.10%,8.02%,2.2,2.3
+https://example.com/cart,0,0,85,80,0%,0%,3.1,3.0
+https://example.com/blog/compost-bin-sizes,30,58,2240,2190,1.34%,2.65%,4.2,4.4
+https://example.com/blog/accounting-for-garden-costs,3,2,300,280,1.00%,0.71%,12.5,13.1
+https://example.com/blog/soil-ph-test,25,24,1600,1550,1.56%,1.55%,7.8,7.9
+https://example.com/blog/raised-bed-soil-mix,41,96,3120,3050,1.31%,3.15%,13.8,7.2
+https://example.com/blog/mulch-types,2,4,160,170,1.25%,2.35%,6.4,6.2
+https://example.com/blog/drip-irrigation-kit,7,6,1480,1390,0.47%,0.43%,17.9,18.3
+https://example.com/blog/fall-garlic-planting,6,0,840,0,0.71%,0%,12.0,0
+https://example.com/blog/rose-aphids,30,40,1100,1150,2.73%,3.48%,4.8,4.7
+https://example.com/blog/tomato-cages?utm_source=newsletter,1,0,120,90,0.83%,0%,9.0,10.2
+https://example.com/blog/winter-pruning-guide,0,9,0,412,0%,2.18%,0,9.6
+https://example.com/category/vegetables,4,5,530,560,0.75%,0.89%,14.2,13.6
+https://example.com/blog/how-deep-to-plant-garlic,19,17,1210,1180,1.57%,1.44%,2.3,2.6
+https://example.com/blog/greenhouse-heaters,0,0,260,240,0%,0%,31.2,33.0
+https://example.com/blog/best-pruning-shears,2,1,640,600,0.31%,0.17%,26.5,28.0
+https://example.com/blog/rain-barrel-setup,3,3,9,11,33.33%,27.27%,12.0,14.5

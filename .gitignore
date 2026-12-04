@@ -3,3 +3,4 @@ node_modules/
 .env
 .env.*
 tests/**/out/
+__pycache__/
