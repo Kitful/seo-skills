@@ -1,0 +1,37 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Plan",
+      "description": "Decide what to write: topic maps, briefs, store ideas and a rival's channels.",
+      "skills": ["topical-map", "content-brief", "store-blog-ideas", "competitor-teardown"]
+    },
+    {
+      "title": "Write",
+      "description": "Articles, product pages, FAQs, titles and intros from your own facts.",
+      "skills": [
+        "how-to-article",
+        "listicle",
+        "comparison-article",
+        "buying-guide",
+        "alternatives-page",
+        "youtube-to-article",
+        "product-description",
+        "faq-section",
+        "seo-title",
+        "article-intro"
+      ]
+    },
+    {
+      "title": "Polish",
+      "description": "Make a draft read as human, match your voice, add images, links and an SEO check.",
+      "skills": ["article-humanizer", "brand-voice", "article-images", "internal-links", "blog-seo-check"]
+    },
+    {
+      "title": "Grow",
+      "description": "Search Console wins, post refreshes and where to launch.",
+      "skills": ["search-console-wins", "content-refresh", "launch-directories"]
+    }
+  ]
+}

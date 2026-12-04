@@ -1,0 +1,22 @@
+{
+  "name": "kitful-skills",
+  "displayName": "Kitful Skills",
+  "version": "0.1.0",
+  "description": "Free skills for writing articles that do not read as AI, SEO on your own site, stores and marketing your product. No key or account needed.",
+  "author": {
+    "name": "Kitful"
+  },
+  "homepage": "https://kitful.ai",
+  "repository": "https://github.com/Kitful/seo-skills",
+  "license": "MIT",
+  "keywords": [
+    "writing",
+    "seo",
+    "content",
+    "blog",
+    "humanizer",
+    "marketing",
+    "ecommerce"
+  ],
+  "logo": ".claude-plugin/icon.png"
+}
