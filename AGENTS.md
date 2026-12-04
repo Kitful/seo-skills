@@ -7,8 +7,14 @@ This repo is public. Nothing private goes in a file or a commit message.
 ```
 skills/<name>/SKILL.md      the skill, and nothing else unless it cannot work without it
 tests/<name>/               drafts and check.py, never installed with the skill
-.claude-plugin/             Claude Code marketplace and plugin manifests
+.claude-plugin/             Claude Code marketplace and plugin manifests, and icon.png (the plugin icon)
+.cursor-plugin/plugin.json  Cursor plugin manifest
+gemini-extension.json       Gemini CLI extension manifest
+skills.sh.json              how skills.sh groups the skills on the repo page
+scripts/chatgpt-plugin.py   builds dist/kitful-skills-chatgpt.zip for the ChatGPT and Codex plugin directory
 ```
+
+`.claude-plugin/plugin.json`, `.cursor-plugin/plugin.json` and `gemini-extension.json` carry the same name, description and version: bump all three together. The ChatGPT build reads its version from `.claude-plugin/plugin.json`.
 
 ## The standard
 
@@ -59,4 +65,4 @@ claude plugin validate .
 DISABLE_TELEMETRY=1 npx skills add . --list
 ```
 
-Add the skill's row to the table in `README.md`.
+Add the skill's row to its stage table in `README.md`, its name to the stage box in the README's first diagram, and its name to the same group in `skills.sh.json`.
