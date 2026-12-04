@@ -42,7 +42,7 @@ State a fact once per item: no part restates the opening sentence. A shape's ope
 1. Alternatives to X: the request names a product to replace. Open on sourced reasons to leave X. Parts: how it differs from X, what you give up, price.
 2. Prompts or templates: items are text to copy. Item: its job, then the text whole in a code block.
 3. Sourced statistics: items are statistics. An H2 per theme. Item: one line, numbered across themes: the figure and what it measures in the source's words, its source's name (linked if given). No source name: drop it.
-4. Costed warnings: items are costs to stop paying. Open on the yearly total. Item: a heading with the claim and its number, the yearly cost as a sum ("$12 x 12 = $144"), what to do instead.
+4. Costed warnings: items are costs to stop paying. Open on the yearly total. Item: a heading with the claim and its number, the yearly cost as a sum ("\$12 x 12 = \$144"), what to do instead.
 5. Story countdown: items are stories about named people. Item: a heading making the point, the story in brief, who reported it.
 6. Countdown by one measure: the request wants the biggest, cheapest or fastest and every item has that figure. Open on the measure and its source. Best figure first.
 7. Feature matrix: the request wants a comparison table. One table, a row per item, "-" where no fact, no item sections.

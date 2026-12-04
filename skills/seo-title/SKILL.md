@@ -50,13 +50,13 @@ Each has:
 
 ## Problem rows
 
-A row matches only when its fix changes the title. A site-name suffix after a pipe or spaced hyphen stays and matches no row, length included. A word inside the search phrase or a name matches only the casing row ("under $500", "iPhone 16", "lower my blood pressure").
+A row matches only when its fix changes the title. A site-name suffix after a pipe or spaced hyphen stays and matches no row, length included. A word inside the search phrase or a name matches only the casing row ("under \$500", "iPhone 16", "lower my blood pressure").
 
 | Pattern | Fix |
 | --- | --- |
 | Search phrase missing or, outside first person, starting past the middle | Move it to the front, its words in order |
 | A count that differs from the draft's items or steps | The draft's number. Under three: no count |
-| A price, percentage, score or survey size the article reports | Remove it. The reader's goal stays ("Save $10,000 in a Year") |
+| A price, percentage, score or survey size the article reports | Remove it. The reader's goal stays ("Save \$10,000 in a Year") |
 | A past or future year (by the session date), or the current year outside a product list or a topic with dated costs, rates or rules | Remove it; add no year. No session date: it stays |
 | Ultimate, Game-Changer, Unlock, Unleash, Supercharge, Elevate | Cut it, unless literal. "Best" and "Complete Guide" are fine |
 | Em or en dash | A colon or comma |

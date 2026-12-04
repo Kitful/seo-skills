@@ -49,7 +49,7 @@ Write in the draft's language, else the user's. Outside English, skip the stock 
 | --- | --- |
 | A feature no rival page mentions | "Not listed", citing the pages read. "No" or "lacks" only when a rival page says so |
 | Two rival pages disagree | Use the one kinder to the rival: lower price, longer trial |
-| "Cheaper", "faster" | Both figures on the same billing period, and the count where it holds: "from 2 sites, $49 against $58 [1]". No figure for one side: cut it |
+| "Cheaper", "faster" | Both figures on the same billing period, and the count where it holds: "from 2 sites, \$49 against \$58 [1]". No figure for one side: cut it |
 | A total for several sites or seats | Only when priced per site or seat: price × count, less that count's discount, working shown once; past the last priced count, its page's words |
 | A motive or forecast about the rival | Cut it |
 
@@ -59,11 +59,11 @@ Your words, never a draft's: cut "In this article", "isn't just X, it's Y" and a
 
 ## Example
 
-Rival page https://lumen.example.com/pricing, read 2026-11-20: "$29 per site a month, 10% off from 3 sites." Brightdesk: $49 a month, unlimited sites.
+Rival page https://lumen.example.com/pricing, read 2026-11-20: "\$29 per site a month, 10% off from 3 sites." Brightdesk: \$49 a month, unlimited sites.
 
 | Sites | Brightdesk | Lumen |
 | --- | --- | --- |
-| 3 | $49 a month | $78.30 a month: 3 × $29, less 10% [1] |
+| 3 | \$49 a month | \$78.30 a month: 3 × \$29, less 10% [1] |
 
 1. https://lumen.example.com/pricing, read 2026-11-20
 
