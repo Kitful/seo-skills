@@ -81,6 +81,8 @@ Write in the request's language, not the pages', headings and table labels too; 
 
 Sitemap: /compare/fennly-vs-draftly, /blog/draftly-alternative, /blog/seo-vs-ppc, /de/blog/seo-oder-sea.
 
+| Channel | Evidence | Source |
+| --- | --- | --- |
 | Languages | no prefix: 3, /de/: 1 | [2] |
 | Comparison pages | 2, both on Draftly | [2] |
 
